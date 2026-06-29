@@ -1,0 +1,6 @@
+{
+  "name": "Siam Tunnel",
+  "description": "Thai VPN Configurator & Setup Guide for iOS and iPadOS. Generate WireGuard QR codes, download mobileconfig profiles, and get step-by-step instructions to unblock Facebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
